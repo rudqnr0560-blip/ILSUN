@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>구미 4공단 전용 유플러스 특별 혜택</title>
+    <!-- 폰트 적용 (Pretendard) -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind Custom Config (유플러스 상징색 추가) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Pretendard', 'sans-serif'],
+                    },
+                    colors: {
+                        uplus: {
+                            DEFAULT: '#E6007E', // 유플러스 마젠타
+                            dark: '#C2006A',
+                            light: '#FF1A9A',
+                            bg: '#FFF0F8'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 부드러운 스크롤 */
+        html { scroll-behavior: smooth; }
+        /* 입력창 포커스 아웃라인 제거 */
+        input:focus { outline: none; border-color: #E6007E; box-shadow: 0 0 0 2px rgba(230, 0, 126, 0.2); }
+        /* 펄스 애니메이션 (마감 강조용) */
+        @keyframes pulse-border {
+            0% { box-shadow: 0 0 0 0 rgba(230, 0, 126, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(230, 0, 126, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(230, 0, 126, 0); }
+        }
+        .animate-pulse-border { animation: pulse-border 2s infinite; }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 antialiased selection:bg-uplus selection:text-white">
+
+    <!-- 메인 컨테이너 (모바일 뷰에 최적화된 중앙 정렬 레이아웃) -->
+    <div class="max-w-md mx-auto bg-white min-h-screen shadow-2xl relative overflow-hidden">
+
+        <!-- ==========================================
+             🚨 [1구역] 헤로(Hero) 섹션
+        =========================================== -->
+        <section class="relative">
+            <!-- [시각 자료 공간] 배너 -->
+            <img src="main.jpg" alt="구미 4공단 전용 유플러스 특별 혜택" class="w-full h-auto object-cover border-b-4 border-uplus">
+
+            <div class="px-5 pt-8 pb-6 text-center">
+                <h1 class="text-2xl font-black text-gray-900 leading-tight mb-3">
+                    가족 통신상품은<br>
+                    <span class="text-uplus">저희가 책임지겠습니다!</span>
+                </h1>
+                <p class="text-base text-gray-600 font-medium mb-5 break-keep">
+                    살기 바쁘시죠? 구미 4공단 근로자 여러분,<br>
+                    <strong class="text-gray-900">상담 신청만 주시면 알아서 최저가로</strong> 만들어드릴게요!
+                </p>
+                <div class="bg-uplus-bg p-4 rounded-xl border border-uplus/20">
+                    <p class="text-sm text-uplus-dark font-bold break-keep leading-relaxed">
+                        고물가 시대, 비싼 기기값 타파!<br>
+                        여러분의 통신비 부담을 완벽하게 덜어드릴<br>
+                        <span class="bg-uplus text-white px-1 mt-1 inline-block">압도적 지원 혜택</span>을 지금 바로 확인하세요.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             💰 [2구역] 핵심 혜택 섹션
+        =========================================== -->
+        <section class="px-5 py-8 bg-gray-50">
+            <h2 class="text-xl font-bold text-center mb-6 break-keep">
+                구미 유일! 저희 매장에서만<br>단독으로 제공되는 <span class="text-uplus">제휴 지원금 총정리</span>
+            </h2>
+            
+            <div class="space-y-4">
+                <!-- 혜택 1 -->
+                <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 transform transition hover:-translate-y-1">
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-2xl mr-4 flex-shrink-0">📱</div>
+                        <div>
+                            <div class="text-sm text-gray-500 font-medium">갤럭시 S26</div>
+                            <div class="font-bold text-lg">기기값 최대 <span class="text-uplus">80만 원</span> 할인!</div>
+                        </div>
+                    </div>
+                    <!-- 이미지 영역 -->
+                    <div class="w-full mt-4 rounded-xl overflow-hidden bg-gray-100 relative aspect-[2/1] border border-gray-200">
+                        <!-- ▼ 실제 이미지 파일명으로 변경 (예: src="benefit1.jpg") ▼ -->
+                        <img src="benefit1.jpg" alt="갤럭시 S26 혜택" class="w-full h-full object-cover relative z-10" onerror="this.style.opacity='0'">
+                        <div class="absolute inset-0 z-0 flex flex-col items-center justify-center text-gray-400">
+                            <svg class="w-8 h-8 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                            <span class="text-sm font-medium">혜택 1 이미지 공간</span>
+                            <span class="text-xs">권장: 800 x 400px</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 혜택 2 -->
+                <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 transform transition hover:-translate-y-1">
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-2xl mr-4 flex-shrink-0">🔄</div>
+                        <div>
+                            <div class="text-sm text-gray-500 font-medium">유심 번호이동</div>
+                            <div class="font-bold text-lg">최대 <span class="text-uplus">40만 원</span> 지급!</div>
+                        </div>
+                    </div>
+                    <!-- 이미지 영역 -->
+                    <div class="w-full mt-4 rounded-xl overflow-hidden bg-gray-100 relative aspect-[2/1] border border-gray-200">
+                        <!-- ▼ 실제 이미지 파일명으로 변경 ▼ -->
+                        <img src="benefit2.jpg" alt="유심 번호이동 혜택" class="w-full h-full object-cover relative z-10" onerror="this.style.opacity='0'">
+                        <div class="absolute inset-0 z-0 flex flex-col items-center justify-center text-gray-400">
+                            <svg class="w-8 h-8 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                            <span class="text-sm font-medium">혜택 2 이미지 공간</span>
+                            <span class="text-xs">권장: 800 x 400px</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 혜택 3 -->
+                <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 transform transition hover:-translate-y-1">
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-2xl mr-4 flex-shrink-0">👶</div>
+                        <div>
+                            <div class="text-sm text-gray-500 font-medium">우리아이 첫 스마트폰 (무너폰2)</div>
+                            <div class="font-bold text-lg">기기값 <span class="text-uplus">0원</span> <span class="text-sm font-normal text-gray-500">(전액 지원)</span></div>
+                        </div>
+                    </div>
+                    <!-- 이미지 영역 -->
+                    <div class="w-full mt-4 rounded-xl overflow-hidden bg-gray-100 relative aspect-[2/1] border border-gray-200">
+                        <!-- ▼ 실제 이미지 파일명으로 변경 ▼ -->
+                        <img src="benefit3.jpg" alt="무너폰2 혜택" class="w-full h-full object-cover relative z-10" onerror="this.style.opacity='0'">
+                        <div class="absolute inset-0 z-0 flex flex-col items-center justify-center text-gray-400">
+                            <svg class="w-8 h-8 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                            <span class="text-sm font-medium">혜택 3 이미지 공간</span>
+                            <span class="text-xs">권장: 800 x 400px</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- 혜택 4 -->
+                <div class="bg-white p-4 rounded-2xl shadow-sm border border-gray-100 transform transition hover:-translate-y-1">
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center text-2xl mr-4 flex-shrink-0">📺</div>
+                        <div>
+                            <div class="text-sm text-gray-500 font-medium">인터넷 + TV 가입</div>
+                            <div class="font-bold text-lg">최대 <span class="text-uplus">110만 원</span> 추가 혜택 팡팡!</div>
+                        </div>
+                    </div>
+                    <!-- 이미지 영역 -->
+                    <div class="w-full mt-4 rounded-xl overflow-hidden bg-gray-100 relative aspect-[2/1] border border-gray-200">
+                        <!-- ▼ 실제 이미지 파일명으로 변경 ▼ -->
+                        <img src="benefit4.jpg" alt="인터넷 TV 혜택" class="w-full h-full object-cover relative z-10" onerror="this.style.opacity='0'">
+                        <div class="absolute inset-0 z-0 flex flex-col items-center justify-center text-gray-400">
+                            <svg class="w-8 h-8 mb-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                            <span class="text-sm font-medium">혜택 4 이미지 공간</span>
+                            <span class="text-xs">권장: 800 x 400px</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             📈 [3구역] 신뢰도 구축 섹션
+        =========================================== -->
+        <section class="px-5 py-10 bg-white">
+            <!-- 실시간 카운팅 -->
+            <div class="text-center mb-8">
+                <div class="inline-flex items-center justify-center bg-orange-100 text-orange-600 font-bold px-4 py-2 rounded-full shadow-inner">
+                    <span class="text-xl mr-1">🔥</span> 이미 <span id="applicant-count" class="text-2xl mx-1 font-black">0</span>분이 상담 신청을 완료하셨습니다!
+                </div>
+            </div>
+
+            <!-- 매장 안내 -->
+            <div class="bg-gray-50 p-5 rounded-xl text-center border border-gray-200">
+                <p class="font-medium text-gray-700 mb-4 break-keep">
+                    "퇴근길에 편하게 들러주세요!<br>방문 전 상담부터 받아보시는 것을 추천합니다."
+                </p>
+                <a href="https://map.naver.com/p/entry/place/1787330687?c=15.00,0,0,0,dh&placePath=/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202602271706&locale=ko&svcName=map_pcv5" target="_blank" class="inline-flex items-center justify-center w-full bg-[#03C75A] text-white font-bold py-3 rounded-lg hover:bg-[#02b350] transition shadow-md">
+                    <span class="mr-2 text-lg">📍</span> 네이버 지도로 매장 오시는 길 확인하기
+                </a>
+                <p class="text-xs text-gray-400 mt-2">* 클릭 시 네이버 지도로 연결됩니다.</p>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             📝 [4구역] 행동 유도(CTA) 및 폼(Form) 섹션
+        =========================================== -->
+        <section class="px-5 py-10 bg-gray-900 text-white pb-28" id="consulting-form">
+            <!-- 마감 강조 -->
+            <div class="bg-red-500 text-white text-center py-2 px-4 rounded-lg font-bold mb-6 animate-pulse-border shadow-lg leading-relaxed">
+                🚨 이 모든 파격적인 혜택,<br>3월 31일까지만 진행되니 서두르세요!
+            </div>
+
+            <div class="text-center mb-6">
+                <h3 class="text-2xl font-bold mb-2">초간편 상담 신청</h3>
+                <p class="text-uplus-light font-medium">"상담은 언제든 무료입니다^^!"</p>
+            </div>
+
+            <!-- 신청 폼 -->
+            <form id="smsForm" class="space-y-4" onsubmit="sendSMS(event)">
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-1">성함</label>
+                    <input type="text" id="custName" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white placeholder-gray-500 focus:ring-2 focus:ring-uplus focus:border-transparent transition" placeholder="홍길동" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-1">소속 (회사명 등)</label>
+                    <input type="text" id="custCompany" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white placeholder-gray-500 focus:ring-2 focus:ring-uplus focus:border-transparent transition" placeholder="LG디스플레이" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-1">전화번호</label>
+                    <input type="tel" id="custPhone" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white placeholder-gray-500 focus:ring-2 focus:ring-uplus focus:border-transparent transition" placeholder="010-0000-0000" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-1">현재 통신사</label>
+                    <select id="custCarrier" class="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white focus:ring-2 focus:ring-uplus focus:border-transparent transition" required>
+                        <option value="" disabled selected>선택해주세요</option>
+                        <option value="SKT">SKT</option>
+                        <option value="KT">KT</option>
+                        <option value="LGU+">LGU+</option>
+                        <option value="알뜰폰">알뜰폰/기타</option>
+                    </select>
+                </div>
+
+                <!-- 제출 버튼 -->
+                <button type="submit" class="w-full bg-uplus hover:bg-uplus-dark text-white font-bold text-lg py-4 rounded-xl mt-6 shadow-[0_4px_14px_0_rgba(230,0,126,0.39)] transform transition hover:-translate-y-0.5 active:translate-y-0 flex items-center justify-center">
+                    지금 바로 혜택 문의하기 🚀
+                </button>
+            </form>
+        </section>
+
+        <!-- 하단 고정 버튼 (Sticky Bottom Bar) -->
+        <div class="fixed bottom-0 left-1/2 transform -translate-x-1/2 w-full max-w-md flex z-50 shadow-[0_-4px_20px_rgba(0,0,0,0.25)]">
+            <!-- 단골 등록 링크 적용 완료 -->
+            <a href="https://ucrm.lguplus.co.kr/mbl/v2/rcmd/moveInfo?param=cGNzMzEyMDQxJjIwMjQwMjIwMDM1ODE2JlFSQ0Rf" target="_blank" class="w-1/2 bg-[#2D2D2D] text-white flex flex-col items-center justify-center py-3 px-2 text-center transition hover:bg-black leading-tight border-r border-gray-700">
+                <span class="text-lg mb-1">🎁</span>
+                <span class="text-[12px] font-bold break-keep">단골 등록 후 사은품 받고<br>소식 받아보기!</span>
+            </a>
+            <!-- 문의하기 버튼 클릭 시 신청 폼으로 스크롤 자동 이동 -->
+            <button type="button" onclick="document.getElementById('consulting-form').scrollIntoView({behavior: 'smooth'});" class="w-1/2 bg-uplus text-white flex flex-col items-center justify-center py-3 px-2 text-center transition hover:bg-uplus-dark leading-tight">
+                <span class="text-lg mb-1">🚀</span>
+                <span class="text-[13px] font-bold break-keep">지금 바로<br>혜택 문의하기</span>
+            </button>
+        </div>
+
+    </div>
+
+    <!-- ==========================================
+         알림 메시지 (모달/토스트) 
+    =========================================== -->
+    <div id="toastMessage" class="fixed bottom-10 left-1/2 transform -translate-x-1/2 bg-gray-800 text-white px-6 py-3 rounded-full shadow-2xl transition-opacity duration-300 opacity-0 pointer-events-none z-50 whitespace-nowrap">
+        알림 메시지 내용
+    </div>
+
+    <!-- ==========================================
+         JavaScript 로직
+    =========================================== -->
+    <script>
+        // 1. 커스텀 토스트 알림 함수 (alert 대체)
+        function showToast(message) {
+            const toast = document.getElementById('toastMessage');
+            toast.innerText = message;
+            toast.classList.remove('opacity-0');
+            toast.classList.add('opacity-100');
+            
+            setTimeout(() => {
+                toast.classList.remove('opacity-100');
+                toast.classList.add('opacity-0');
+            }, 3000);
+        }
+
+        // 2. 실시간 신청자 카운팅 롤링 애니메이션
+        function startCounterAnimation() {
+            // 오늘 날짜를 기준으로 설정 (최초 시작점: 2026-02-27)
+            const baseDate = new Date('2026-02-27');
+            const today = new Date();
+            
+            // 날짜 차이 계산 (미래일 경우 대비해 음수 방지)
+            const diffTime = Math.max(0, today.getTime() - baseDate.getTime());
+            const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+            
+            // 기본값 374명 + (경과일수 * 36명)
+            const targetCount = 374 + (diffDays * 36);
+            const counterElement = document.getElementById('applicant-count');
+            
+            let currentCount = 0;
+            // 1.5초 동안 애니메이션
+            const duration = 1500;
+            const frames = 60;
+            const step = targetCount / (duration / (1000 / frames));
+            
+            const counterInterval = setInterval(() => {
+                currentCount += step;
+                if(currentCount >= targetCount) {
+                    counterElement.innerText = targetCount.toLocaleString();
+                    clearInterval(counterInterval);
+                } else {
+                    counterElement.innerText = Math.floor(currentCount).toLocaleString();
+                }
+            }, 1000 / frames);
+        }
+
+        // 3. 문자(SMS) 자동 완성 및 발송 연결 로직
+        function sendSMS(event) {
+            event.preventDefault(); // 폼 기본 제출 방지
+
+            const name = document.getElementById('custName').value.trim();
+            const company = document.getElementById('custCompany').value.trim();
+            const phone = document.getElementById('custPhone').value.trim();
+            const carrier = document.getElementById('custCarrier').value;
+
+            if(!name || !company || !phone || !carrier) {
+                showToast('모든 정보를 정확히 입력해주세요.');
+                return;
+            }
+
+            // 전송할 문자 내용 구성
+            const message = `[구미4공단 단독혜택 상담신청]
+이름: ${name}
+소속: ${company}
+연락처: ${phone}
+현재통신사: ${carrier}
+
+상담을 신청합니다. 빠르게 연락 부탁드립니다.`;
+
+            const encodedMessage = encodeURIComponent(message);
+            const targetPhone = '01055556724';
+
+            // 사용자의 기기(OS) 판별하여 SMS 링크 포맷 맞추기
+            const userAgent = navigator.userAgent || navigator.vendor || window.opera;
+            let smsLink = `sms:${targetPhone}?body=${encodedMessage}`;
+            
+            // iOS 기기 대응 (iOS는 파라미터 연결에 &를 사용하는 경우가 있음)
+            if (/iPad|iPhone|iPod/.test(userAgent) && !window.MSStream) {
+                smsLink = `sms:${targetPhone}&body=${encodedMessage}`; 
+            }
+
+            // 문자 발송 앱 열기
+            window.location.href = smsLink;
+        }
+
+        // 페이지 로드 시 카운터 애니메이션 실행
+        window.onload = () => {
+            startCounterAnimation();
+        };
+    </script>
+</body>
+</html>
